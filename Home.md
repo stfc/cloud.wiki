@@ -3,7 +3,7 @@ Each version will have a cosponsoring Milestone. For the time being, there will 
 
 0.1.0 (It's all about that Base)
 ---
-- [x] Fix known typos. [#2](../issues/2), [#17](../issues/18)
+- [x] Fix known typos. [#2](../issues/2), [#17](../issues/17)
 - [ ] Implement restructuring of menus. [#19](../issues/19), [#1](../issues/1)
 - [ ] Add Analytics. [#11](../issues/11)
 - [ ] Understand what support is needed for IE. [#7](../issues/7)
